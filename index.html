@@ -1,0 +1,160 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+
+  <!-- CSS do AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-neutral-800">
+
+  <header id="mainmenu" class="relative h-screen bg-center bg-cover" style="background-image: url('./assets/capa.png');">
+  <!-- Sobreposição degradê -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-transparent"></div>
+
+  <!-- menu fixo no topo -->
+  <nav id="mainNav" class="fixed top-0 left-0 w-full z-50 flex justify-center gap-10 p-5 text-white font-semibold bg-black/30 backdrop-blur-md shadow-md transition-transform duration-300">
+  <a href="#mainmenu" class="hover:text-amber-300 transition">INÍCIO</a>
+  <a href="#SERVICOS" class="hover:text-amber-300 transition">SERVIÇOS</a>
+  <a href="#CONTATO" class="hover:text-amber-300 transition">CONTATO</a>
+</nav>
+
+
+  <!-- conteúdo central -->
+  <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4">
+    <img src="./assets/icon.png" alt="icon" class="h-20 mb-6 drop-shadow-lg animate-bounce">
+    <h1 class="text-5xl sm:text-6xl font-extrabold drop-shadow-lg">Maurício Guincho</h1>
+    <p class="mt-3 text-lg sm:text-xl opacity-90 drop-shadow">Precisando de ajuda? Atendimento 24 horas</p>
+    <a href="https://wa.me/5592981704322?text=Ol%C3%A1%2C%20estou%20precisando%20de%20um%20guincho%20nesse%20momento" target="_blank"
+       class="mt-8 px-8 py-3 rounded-full font-bold shadow-lg bg-gradient-to-r from-red-700 to-red-500 hover:scale-105 transition-transform duration-300">
+      Pedir Guincho agora
+    </a>
+  </div>
+</header>
+
+
+
+<article id="SERVICOS" class="sm:m-40 text-center">
+  <h1 class="font-bold text-white text-2xl mt-8 mb-5" data-aos="fade-down">SERVIÇOS</h1>
+
+  <div class="flex flex-col sm:flex-row items-center justify-center gap-5 sm:gap-10">
+    <!-- Card 1 -->
+    <div class="mb-5 sm:mb-0 bg-white/10 rounded-xl shadow-xl p-3 transition-transform duration-500 transform hover:scale-105 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+      <a href="https://wa.me/5592995240040?text=Ol%C3%A1%20preciso%20de%20um%20reboque" target="_blank">
+        <img class="h-44 w-full rounded-xl object-cover" src="./assets/foto01.png" alt="reboque">
+      </a>
+      <p class="text-sm sm:text-base text-white font-medium mt-2">
+        Resgate<br /> qualquer localidade
+        
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="mb-5 sm:mb-0 bg-white/10 rounded-xl shadow-xl p-3 transition-transform duration-500 transform hover:scale-105 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+      <a href="https://wa.me/5592995240040?text=Preciso%20de%20resgate%20para%20carro%20grande%2C%20m%C3%A9dio%20ou%20pequeno" target="_blank">
+        <img class="h-44 w-full rounded-xl object-cover" src="./assets/foto02.png" alt="auto socorro">
+      </a>
+      <p class="text-sm sm:text-base text-white font-medium mt-2">
+        Auto socorro carros <br />
+        pequenos, médios e grandes
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="mb-5 sm:mb-0 bg-white/10 rounded-xl shadow-xl p-3 transition-transform duration-500 transform hover:scale-105 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+      <a href="https://wa.me/5592995240040?text=Ol%C3%A1%20preciso%20de%20uma%20recarga%20de%20bateria%20ou%20chupeta">
+        <img class="h-44 w-full rounded-xl object-cover" src="./assets/foto03.png" alt="recarga">
+      </a>
+      <p class="text-sm sm:text-base text-white font-medium mt-2">
+        Recarga <br />
+        (Chupeta e Bateria)
+      </p>
+    </div>
+  </div>
+</article>
+
+
+
+
+  <hr>
+
+  <section id="SOBRE" class="m-5 sm:m-20">
+    <h1 class="font-bold text-white text-2xl mb-8 text-center" data-aos="fade-down">SOBRE NÓS</h1>
+
+    <div class="flex flex-col md:flex-row items-center justify-center gap-10">
+      <!-- imagem -->
+      <div class="mb-5 md:mb-0 md:flex-shrink-0 transition-transform duration-500 transform hover:scale-105 hover:shadow-xl rounded-2xl overflow-hidden bg-white/10" data-aos="fade-up">
+        <img
+          class="h-96 w-full object-cover rounded-2xl"
+          src="./assets/logo.jpeg"
+          alt="logo"
+        />
+      </div>
+
+      <!-- texto -->
+      <div class="max-w-xl text-white text-sm sm:text-base font-medium text-justify bg-white/5 p-5 rounded-xl shadow-inner" data-aos="fade-up" data-aos-delay="100">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam nam autem repudiandae recusandae, magnam labore ducimus voluptates impedit nobis quam culpa nemo veniam pariatur aspernatur voluptatem laboriosam accusamus optio doloribus, numquam non voluptate! Omnis magni sunt dolore quisquam amet veritatis possimus ducimus illo, iure qui blanditiis saepe temporibus, velit commodi? Eum, quibusdam, doloremque minus laborum laboriosam beatae maxime possimus rem esse ipsam harum consequatur saepe consectetur. Praesentium nemo repellendus sint necessitatibus eum sapiente. Eligendi, nesciunt sit, perferendis harum deleniti nemo cum doloremque labore dolore voluptas consectetur molestias mollitia. Eligendi culpa 
+      </div>
+    </div>
+  </section>
+
+
+<section id="CONTATO" class="w-full py-16 px-5 sm:px-20 bg-white">
+  <h1 class="font-black text-3xl text-red-700 text-center mb-12" data-aos="fade-down">SERVIÇO 24 HORAS</h1>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6">
+    <a href="https://wa.me/5592981704322?text=Ol%C3%A1%2C%20estou%20precisando%20de%20um%20guincho%20nesse%20momento " class="flex items-center justify-center gap-3 p-5 bg-red-50 rounded-xl shadow hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="100" target="_blank">
+      <img class="h-12" src="./assets/wpp.png" alt="whatsapp">
+      <span class="text-lg font-semibold text-red-700">(92) 98170-4322</span>
+    </a>
+
+    <a target="_blank" href="https://wa.me/5592995240040?text=Ol%C3%A1%2C%20estou%20precisando%20de%20um%20guincho%20nesse%20momento" class="flex items-center justify-center gap-3 p-5 bg-red-50 rounded-xl shadow hover:shadow-lg transition duration-300" data-aos="fade-up" data-aos-delay="200">
+      <img class="h-12" src="./assets/wpp.png" alt="whatsapp">
+      <span class="text-lg font-semibold text-red-700">92 99524-0040</span>
+    </a>
+
+  </div>
+</section>
+
+
+<footer class="h-52 text-white flex font-medium flex-col justify-center items-center text-center">
+  <h1> Mauricio Guincho - Deus é fiel</h1>
+  <p>Desenvolvido por Coordenada Tecnologia</p>
+  <p>&copy; Todos os direito reservados</p>
+
+  <a href="#mainmenu" ><p class=" m-4 hover:text-red-600 text-left justify-start items-start">Voltar ao topo</p></a>
+
+</footer>
+
+
+
+
+
+  <!-- JS do AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800, // duração da animação
+      once: true     // anima apenas uma vez
+    });
+
+     let lastScrollTop = 0;
+  const nav = document.getElementById("mainNav");
+
+  window.addEventListener("scroll", function() {
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    if (scrollTop > lastScrollTop) {
+      // rolando pra baixo → nav visível
+      nav.style.transform = "translateY(0)";
+    } else {
+      // rolando pra cima → nav some
+      nav.style.transform = "translateY(-100%)";
+    }
+    lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; // previne valores negativos
+  }, false);
+  </script>
+
+</body>
+</html>
